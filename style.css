@@ -1,0 +1,389 @@
+/* Styl podstawowy (LIGHT MODE) /
+body {
+    background-color: #f0f0f0;
+    color: black;
+    font-family: Arial;
+    margin: 0;
+    transition: 0.3s;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+    margin: 0;
+}
+
+/* kontener /
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+/ karty /
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/ układ tekst + obraz /
+.row {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+/ obraz /
+.row img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+/ tekst /
+.row div {
+    flex: 1;
+}
+
+/ nagłówki */
+h1 {
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+}
+
+body {
+    font-size: 18px;
+}
+
+.card {
+    font-size: 20px;
+}
+
+.navbar {
+    background: #222;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Główna zawartość /
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/ Karta */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 24px;
+    margin-top: 20px;
+}
+
+p {
+    font-size: 18px;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+
+.dark {
+    background: #121212;
+    color: white;
+}
+
+.dark .card {
+    background: #1e1e1e;
+}
+
+.card {
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+
+
+.card {
+    border-left: 5px solid #007BFF;
+}
+
+
+
+button {
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(45deg, blue, purple);
+    color: white;
+}
+
+
+
+h2 {
+    margin-top: 40px;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+    margin: 0;
+    transition: 0.3s;
+}
+
+/* NAVBAR /
+.navbar {
+    background: #222;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/ CONTAINER /
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+/ KARTY /
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    border-left: 5px solid #007BFF;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/ UKŁAD /
+.row {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+/ OBRAZY /
+.row img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+/ TEKST /
+.row div {
+    flex: 1;
+}
+
+/ NAGŁÓWKI /
+h1 {
+    text-align: center;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+/ PRZYCISKI /
+button {
+    padding: 12px 25px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(45deg, blue, purple);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/ DARK MODE */
+.dark {
+    background: #121212;
+    color: white;
+}
+
+.dark .card {
+    background: #1e1e1e;
+}
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/ Karta /
+.card {
+    background-color: white;
+    padding: 20px;
+    width: 300px;
+    margin: 100px auto;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+/ 🔥 DARK MODE /
+.dark {
+    background-color: #121212;
+    color: white;
+}
+
+/ Karta w dark mode /
+.dark .card {
+    background-color: #1e1e1e;
+}
+
+/ Przyciski /
+button {
+    margin: 10px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/ Hover */
+button {
+    padding: 20px 40px;
+    font-size: 20px;
+    border-radius: 15px;
+}
+button:active {
+    transform: scale(0.95);
+}
+img {
+    width: 500px;
+}
+
+
+
+#lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+    justify-content: center;
+    align-items: center;
+}
+
+#lightbox img {
+    max-width: 80%;
+    max-height: 80%;
+}
+
+/* ukryte na start /
+.anim {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: 0.6s;
+}
+
+/ gdy się pojawi */
+.anim.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
